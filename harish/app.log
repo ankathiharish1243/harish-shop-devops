@@ -1,0 +1,7 @@
+2026-12-19 INFO harish-shop started on port 3000
+2026-12-19 INFO User Harish logged in
+2026-12-19 WARNING Memory usage high
+2026-12-19 ERROR Database connection failed
+2026-12-19 INFO User Ravi placed order
+2026-12-19 ERROR Payment failed for order 101
+2026-12-19 INFO Order delivered successfully

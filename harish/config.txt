@@ -1,0 +1,4 @@
+APP_NAME=harish-shop
+PORT=3000
+ENV=dev
+
